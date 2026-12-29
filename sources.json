@@ -1,5 +1,5 @@
 {
-  "name": "LibreTV 自动源列表（2026-12-29 01:22 UTC 实测）",
+  "name": "LibreTV 自动源列表（2026-12-29 22:56 UTC 实测）",
   "version": 3,
   "sources": [
     {
@@ -15,11 +15,6 @@
     {
       "name": "光速",
       "url": "https://api.guangsuapi.com/api.php/provide/vod/",
-      "isAdult": false
-    },
-    {
-      "name": "小鸡",
-      "url": "https://api.xiaojizy.live/provide/vod/",
       "isAdult": false
     },
     {
@@ -65,11 +60,6 @@
     {
       "name": "红牛",
       "url": "http://hongniuzy2.com/api.php/provide/vod/",
-      "isAdult": false
-    },
-    {
-      "name": "艾旦",
-      "url": "https://lovedan.net/api.php/provide/vod",
       "isAdult": false
     },
     {
